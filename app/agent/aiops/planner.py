@@ -98,7 +98,7 @@ async def planner(state: PlanExecuteState) -> Dict[str, Any]:
 
         # 获取 MCP 工具
         mcp_client = await get_mcp_client_with_retry()
-        mcp_tools = await mcp_client.get_tools()
+        mcp_tools = await mcp_client.get_mcp_tools()
 
         # 合并所有工具
         all_tools = local_tools + mcp_tools
